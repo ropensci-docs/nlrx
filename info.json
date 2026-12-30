@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "cfad47410b55f3eac317e67b8bb404ebdd6425d8",
+    "author": "Sebastian Hanss <sebastian@hanss.info>",
+    "time": "2026-11-30T15:15:17Z",
+    "files": 2,
+    "merge": false,
+    "message": "ci: skip the large-version NOTE in the CRAN incoming job; credit #113\n\nDevelopment versions (x.y.z.9000) always trigger the \"Version contains\nlarge components\" NOTE, which failed the job on every push.\n"
+  },
+  "repo": "https://github.com/ropensci/nlrx",
+  "pkg": "nlrx",
+  "time": "2026-12-30T13:59:20Z"
+}
